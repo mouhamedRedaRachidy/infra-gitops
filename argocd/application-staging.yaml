@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://github.com/mouhamedRedaRachidy/infra-gitops.git
     targetRevision: main
-    path: infra/overlays/stage
+    path: overlays/stage
 
   destination:
     server: https://kubernetes.default.svc
