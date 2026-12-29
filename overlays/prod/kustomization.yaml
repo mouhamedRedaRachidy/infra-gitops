@@ -1,0 +1,19 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: gitops-prod
+
+resources:
+  - ../../base
+  - namespace.yaml
+
+namePrefix: prod-
+
+configMapGenerator:
+  - name: backend-gitops-config
+    behavior: replace
+    envs:
+      - configmap.env
+
+patches:
+  - path: deployment-patches.yaml
