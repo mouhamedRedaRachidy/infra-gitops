@@ -8,4 +8,4 @@ spec:
     spec:
       containers:
         - name: backend
-          image: rachidy212/gitops-app:4fd4f7c125fd99b97d65690a0f24bb5ce691c46d
+          image: rachidy212/gitops-app:91643308076d2ff097efea13b94a1c125246e7b4
