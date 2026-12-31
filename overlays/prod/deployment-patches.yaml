@@ -4,3 +4,8 @@ metadata:
   name: gitops-app
 spec:
   replicas: 5
+  template:
+    spec:
+      containers:
+        - name: backend
+          image: rachidy212/gitops-projet:1.0.0
