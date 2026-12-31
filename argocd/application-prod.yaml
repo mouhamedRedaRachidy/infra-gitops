@@ -16,7 +16,5 @@ spec:
     server: https://kubernetes.default.svc
     namespace: gitops-prod
 
-  syncPolicy:
-    automated:
-      prune: true
-      selfHeal: true
+  # Sync manuel uniquement (pas de sync automatique en prod)
+  syncPolicy: {}
